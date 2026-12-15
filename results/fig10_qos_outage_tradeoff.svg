@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="460" viewBox="0 0 700 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="102" y1="382.0" x2="676" y2="382.0" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="90" y="388.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="17" fill="#374151">50%</text>
+<line x1="102" y1="316.9" x2="676" y2="316.9" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="90" y="322.9" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="17" fill="#374151">60%</text>
+<line x1="102" y1="251.8" x2="676" y2="251.8" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="90" y="257.8" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="17" fill="#374151">70%</text>
+<line x1="102" y1="186.7" x2="676" y2="186.7" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="90" y="192.7" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="17" fill="#374151">80%</text>
+<line x1="102" y1="121.6" x2="676" y2="121.6" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="90" y="127.6" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="17" fill="#374151">90%</text>
+<line x1="102" y1="56.5" x2="676" y2="56.5" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="90" y="62.5" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="17" fill="#374151">100%</text>
+<line x1="102.0" y1="24" x2="102.0" y2="382" stroke="#f3f4f6" stroke-width="1"/>
+<text x="102.0" y="408" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="17" fill="#374151">0.00</text>
+<line x1="197.7" y1="24" x2="197.7" y2="382" stroke="#f3f4f6" stroke-width="1"/>
+<text x="197.7" y="408" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="17" fill="#374151">0.75</text>
+<line x1="293.3" y1="24" x2="293.3" y2="382" stroke="#f3f4f6" stroke-width="1"/>
+<text x="293.3" y="408" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="17" fill="#374151">1.50</text>
+<line x1="389.0" y1="24" x2="389.0" y2="382" stroke="#f3f4f6" stroke-width="1"/>
+<text x="389.0" y="408" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="17" fill="#374151">2.25</text>
+<line x1="484.7" y1="24" x2="484.7" y2="382" stroke="#f3f4f6" stroke-width="1"/>
+<text x="484.7" y="408" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="17" fill="#374151">3.00</text>
+<line x1="580.3" y1="24" x2="580.3" y2="382" stroke="#f3f4f6" stroke-width="1"/>
+<text x="580.3" y="408" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="17" fill="#374151">3.75</text>
+<line x1="676.0" y1="24" x2="676.0" y2="382" stroke="#f3f4f6" stroke-width="1"/>
+<text x="676.0" y="408" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="17" fill="#374151">4.50</text>
+<rect x="102" y="24" width="574" height="358" fill="none" stroke="#111827" stroke-width="1.5"/>
+<text x="389.0" y="444" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="18.5" font-weight="bold" fill="#1f2937">Energy Efficiency (Mbit/J) — Higher is Better</text>
+<text x="24" y="203.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="18.5" font-weight="bold" fill="#1f2937" transform="rotate(-90 24 203.0)">QoS Outage (%) — Lower is Better</text>
+<text x="670" y="372" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="15.5" font-weight="bold" fill="#059669">Pareto Optimal (High EE, Low Outage)</text>
+<rect x="567.6" y="313.7" width="60.0" height="35.8" rx="6" fill="#ecfdf5" fill-opacity="0.6" stroke="#059669" stroke-width="1.2" stroke-dasharray="4,3"/>
+<circle cx="184.7" cy="56.5" r="6.5" fill="#6b7280" stroke="#ffffff" stroke-width="1.6"/>
+<text x="200.0" y="62.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="15.5" font-weight="bold" fill="#6b7280">Equal Power (0.65, 100.0%)</text>
+<circle cx="236.3" cy="294.8" r="6.5" fill="#d97706" stroke="#ffffff" stroke-width="1.6"/>
+<text x="245.0" y="276.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="15.5" font-weight="bold" fill="#d97706">FTPA Heuristic (1.05, 63.4%)</text>
+<line x1="585.3" y1="331.7" x2="590.0" y2="128.0" stroke="#9333ea" stroke-width="1.3" stroke-dasharray="3,2" opacity="0.8"/>
+<circle cx="585.3" cy="331.7" r="6.5" fill="#9333ea" stroke="#ffffff" stroke-width="1.6"/>
+<text x="668.0" y="118.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="15.5" font-weight="bold" fill="#9333ea">Centralized PPO (3.79, 57.7%)</text>
+<line x1="601.4" y1="335.9" x2="494.0" y2="332.0" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="3,2" opacity="0.8"/>
+<circle cx="601.4" cy="335.9" r="6.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.6"/>
+<text x="488.0" y="336.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="15.5" font-weight="bold" fill="#ea580c">MAPPO + Delayed (3.92, 57.1%)</text>
+<line x1="602.4" y1="333.5" x2="511.0" y2="224.0" stroke="#059669" stroke-width="1.3" stroke-dasharray="3,2" opacity="0.8"/>
+<circle cx="602.4" cy="333.5" r="8.0" fill="#059669" stroke="#ffffff" stroke-width="1.6"/>
+<text x="505.0" y="224.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="15.5" font-weight="bold" fill="#059669">Proposed: MAPPO+GRU (3.92, 57.5%)</text>
+<line x1="606.8" y1="339.7" x2="536.0" y2="174.0" stroke="#2563eb" stroke-width="1.3" stroke-dasharray="3,2" opacity="0.8"/>
+<circle cx="606.8" cy="339.7" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.6"/>
+<text x="530.0" y="174.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="15.5" font-weight="bold" fill="#2563eb">Oracle Future CSI (3.96, 56.5%)</text>
+</svg>

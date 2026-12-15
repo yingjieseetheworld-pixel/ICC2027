@@ -1,0 +1,443 @@
+{
+  "phase2_channel_statistics": {
+    "mean_abs": 0.028445535311369504,
+    "unit_variance": 0.9948616886675203,
+    "real_var": 0.49724969387011925,
+    "imag_var": 0.49680284631825067,
+    "real_imag_cov": 0.007863861792198666,
+    "empirical_rho": 0.9910855894333872,
+    "theoretical_rho": 0.991137061922627,
+    "rho_abs_error": 5.147248923975667e-05,
+    "max_pathloss_ratio_error": 0.027841034477917637
+  },
+  "phase2_power_allocation_baselines": {
+    "Equal Power Allocation": {
+      "mean_ee_mbit_per_joule": 0.7419564799728927,
+      "mean_sum_rate_mbps": 2.6944735325331366,
+      "qos_outage_percent": 100.0,
+      "sic_success_percent": 0.0,
+      "mean_tx_power_w": 1.0
+    },
+    "Fixed NOMA Power (0.78 / 0.22)": {
+      "mean_ee_mbit_per_joule": 1.456935524310561,
+      "mean_sum_rate_mbps": 5.2909763777594065,
+      "qos_outage_percent": 41.416666666666664,
+      "sic_success_percent": 71.33333333333333,
+      "mean_tx_power_w": 1.0
+    },
+    "Channel-Aware EE Allocation (Perfect CSI)": {
+      "mean_ee_mbit_per_joule": 4.340294319497002,
+      "mean_sum_rate_mbps": 5.254040492022687,
+      "qos_outage_percent": 42.666666666666664,
+      "sic_success_percent": 72.33333333333333,
+      "mean_tx_power_w": 0.08000000000000003
+    }
+  },
+  "phase3_e1_doppler_sweep": [
+    {
+      "doppler_hz": 5.0,
+      "jakes_rho": 0.9997532751097258,
+      "persistence": {
+        "nmse_linear": 0.03533230729080482,
+        "nmse_db": -14.518280010891866,
+        "rmse": 0.17950175939557222,
+        "cosine_similarity": 0.9832556774065441
+      },
+      "ar1": {
+        "nmse_linear": 0.03415438990451374,
+        "nmse_db": -14.665534680065171,
+        "rmse": 0.1764842591696183,
+        "cosine_similarity": 0.9832556774065441
+      },
+      "gru": {
+        "nmse_linear": 0.0060030868202954855,
+        "nmse_db": -22.216253755675666,
+        "rmse": 0.07398948806788681,
+        "cosine_similarity": 0.997070506564011
+      },
+      "theoretical_persistence_nmse_db": -14.932754894721768,
+      "theoretical_ar1_nmse_db": -15.067972347437825,
+      "gru_gain_over_persistence_db": 7.6979737447838,
+      "gru_gain_over_ar1_db": 7.550719075610495,
+      "system_ee_mbit_per_joule": {
+        "delayed": 4.380937055117262,
+        "ar1": 4.380937055117262,
+        "gru": 4.4153003066717655,
+        "oracle": 4.394602505504331
+      },
+      "system_qos_outage_percent": {
+        "delayed": 35.78767123287671,
+        "ar1": 35.78767123287671,
+        "gru": 31.84931506849315,
+        "oracle": 31.934931506849313
+      },
+      "system_sic_success_percent": {
+        "delayed": 98.97260273972603,
+        "ar1": 98.97260273972603,
+        "gru": 100.0,
+        "oracle": 100.0
+      }
+    },
+    {
+      "doppler_hz": 15.0,
+      "jakes_rho": 0.9977805715394159,
+      "persistence": {
+        "nmse_linear": 0.03968135333793203,
+        "nmse_db": -14.01413524593128,
+        "rmse": 0.1900283703164219,
+        "cosine_similarity": 0.9810791697905508
+      },
+      "ar1": {
+        "nmse_linear": 0.038340658517987625,
+        "nmse_db": -14.163404321915964,
+        "rmse": 0.1867905883589833,
+        "cosine_similarity": 0.9810791697905505
+      },
+      "gru": {
+        "nmse_linear": 0.015815924677754688,
+        "nmse_db": -18.009054119868345,
+        "rmse": 0.11996995616289294,
+        "cosine_similarity": 0.9922245829364306
+      },
+      "theoretical_persistence_nmse_db": -14.42954604460746,
+      "theoretical_ar1_nmse_db": -14.565348533628784,
+      "gru_gain_over_persistence_db": 3.994918873937065,
+      "gru_gain_over_ar1_db": 3.8456497979523814,
+      "system_ee_mbit_per_joule": {
+        "delayed": 2.9255322730760804,
+        "ar1": 2.9255322730760804,
+        "gru": 2.9581717020323204,
+        "oracle": 3.058214337628586
+      },
+      "system_qos_outage_percent": {
+        "delayed": 67.8082191780822,
+        "ar1": 67.8082191780822,
+        "gru": 67.12328767123287,
+        "oracle": 67.29452054794521
+      },
+      "system_sic_success_percent": {
+        "delayed": 48.11643835616438,
+        "ar1": 48.11643835616438,
+        "gru": 50.17123287671233,
+        "oracle": 54.62328767123287
+      }
+    },
+    {
+      "doppler_hz": 30.0,
+      "jakes_rho": 0.991137061922627,
+      "persistence": {
+        "nmse_linear": 0.05502191309405654,
+        "nmse_db": -12.594643134056625,
+        "rmse": 0.2239005758050954,
+        "cosine_similarity": 0.973555963545129
+      },
+      "ar1": {
+        "nmse_linear": 0.0529201055819631,
+        "nmse_db": -12.763792980140487,
+        "rmse": 0.2195824963747704,
+        "cosine_similarity": 0.973555963545129
+      },
+      "gru": {
+        "nmse_linear": 0.03716181240054718,
+        "nmse_db": -14.299031133984627,
+        "rmse": 0.18400762100235793,
+        "cosine_similarity": 0.9814917184862305
+      },
+      "theoretical_persistence_nmse_db": -13.06724699294952,
+      "theoretical_ar1_nmse_db": -13.2093746881138,
+      "gru_gain_over_persistence_db": 1.7043879999280023,
+      "gru_gain_over_ar1_db": 1.5352381538441406,
+      "system_ee_mbit_per_joule": {
+        "delayed": 3.1451272489879,
+        "ar1": 3.1451272489879,
+        "gru": 3.208004362377356,
+        "oracle": 3.274950663283025
+      },
+      "system_qos_outage_percent": {
+        "delayed": 62.5,
+        "ar1": 62.5,
+        "gru": 61.81506849315068,
+        "oracle": 61.81506849315068
+      },
+      "system_sic_success_percent": {
+        "delayed": 64.8972602739726,
+        "ar1": 64.8972602739726,
+        "gru": 66.60958904109589,
+        "oracle": 67.97945205479452
+      }
+    },
+    {
+      "doppler_hz": 50.0,
+      "jakes_rho": 0.9754777740752495,
+      "persistence": {
+        "nmse_linear": 0.080739329611611,
+        "nmse_db": -10.929148609101828,
+        "rmse": 0.28289368832861395,
+        "cosine_similarity": 0.9604256394550633
+      },
+      "ar1": {
+        "nmse_linear": 0.07761524244563725,
+        "nmse_db": -11.10052981577075,
+        "rmse": 0.27736662218433744,
+        "cosine_similarity": 0.9604256394550633
+      },
+      "gru": {
+        "nmse_linear": 0.06933661379108658,
+        "nmse_db": -11.590373719059762,
+        "rmse": 0.2621573283393755,
+        "cosine_similarity": 0.9647946706508957
+      },
+      "theoretical_persistence_nmse_db": -10.933028642053467,
+      "theoretical_ar1_nmse_db": -11.100733925840021,
+      "gru_gain_over_persistence_db": 0.6612251099579343,
+      "gru_gain_over_ar1_db": 0.48984390328901206,
+      "system_ee_mbit_per_joule": {
+        "delayed": 3.6251733442196152,
+        "ar1": 3.6251733442196143,
+        "gru": 3.636255330017596,
+        "oracle": 3.702081659340516
+      },
+      "system_qos_outage_percent": {
+        "delayed": 56.16438356164384,
+        "ar1": 56.16438356164384,
+        "gru": 55.65068493150685,
+        "oracle": 53.33904109589041
+      },
+      "system_sic_success_percent": {
+        "delayed": 77.3972602739726,
+        "ar1": 77.3972602739726,
+        "gru": 77.91095890410959,
+        "oracle": 78.5958904109589
+      }
+    },
+    {
+      "doppler_hz": 80.0,
+      "jakes_rho": 0.9378250278703937,
+      "persistence": {
+        "nmse_linear": 0.16325999955487916,
+        "nmse_db": -7.8712020902068245,
+        "rmse": 0.3986709145128811,
+        "cosine_similarity": 0.9207495997036168
+      },
+      "ar1": {
+        "nmse_linear": 0.1540089348628311,
+        "nmse_db": -8.12454082741057,
+        "rmse": 0.38721093682280644,
+        "cosine_similarity": 0.920749599703617
+      },
+      "gru": {
+        "nmse_linear": 0.150272096398818,
+        "nmse_db": -8.231216548426515,
+        "rmse": 0.3824844904802278,
+        "cosine_similarity": 0.9227824934992007
+      },
+      "theoretical_persistence_nmse_db": -8.069513517451577,
+      "theoretical_ar1_nmse_db": -8.313717392438857,
+      "gru_gain_over_persistence_db": 0.36001445821969025,
+      "gru_gain_over_ar1_db": 0.1066757210159448,
+      "system_ee_mbit_per_joule": {
+        "delayed": 3.4053568352734276,
+        "ar1": 3.4053568352734276,
+        "gru": 3.425818831639168,
+        "oracle": 3.5784666102840466
+      },
+      "system_qos_outage_percent": {
+        "delayed": 52.31164383561644,
+        "ar1": 52.31164383561644,
+        "gru": 51.455479452054796,
+        "oracle": 50.94178082191781
+      },
+      "system_sic_success_percent": {
+        "delayed": 61.13013698630137,
+        "ar1": 61.13013698630137,
+        "gru": 61.64383561643836,
+        "oracle": 64.21232876712328
+      }
+    },
+    {
+      "doppler_hz": 100.0,
+      "jakes_rho": 0.9037126420924663,
+      "persistence": {
+        "nmse_linear": 0.22279433642719498,
+        "nmse_db": -6.520958533981284,
+        "rmse": 0.4755114509535357,
+        "cosine_similarity": 0.8904769710504354
+      },
+      "ar1": {
+        "nmse_linear": 0.20726942736554993,
+        "nmse_db": -6.834647524436257,
+        "rmse": 0.4586448594787489,
+        "cosine_similarity": 0.8904769710504354
+      },
+      "gru": {
+        "nmse_linear": 0.20493022421332582,
+        "nmse_db": -6.88393984785444,
+        "rmse": 0.45604942668738113,
+        "cosine_similarity": 0.8918353870530604
+      },
+      "theoretical_persistence_nmse_db": -6.493692491703858,
+      "theoretical_ar1_nmse_db": -6.812314868743027,
+      "gru_gain_over_persistence_db": 0.36298131387315546,
+      "gru_gain_over_ar1_db": 0.04929232341818324,
+      "system_ee_mbit_per_joule": {
+        "delayed": 3.0154787445852436,
+        "ar1": 3.015478744585243,
+        "gru": 3.0232586753502257,
+        "oracle": 3.2812800079726507
+      },
+      "system_qos_outage_percent": {
+        "delayed": 63.09931506849315,
+        "ar1": 63.09931506849315,
+        "gru": 62.24315068493151,
+        "oracle": 59.417808219178085
+      },
+      "system_sic_success_percent": {
+        "delayed": 56.16438356164384,
+        "ar1": 56.16438356164384,
+        "gru": 56.50684931506849,
+        "oracle": 60.102739726027394
+      }
+    }
+  ],
+  "phase3_e1_snr_sweep": [
+    {
+      "pilot_snr_db": 5.0,
+      "persistence": {
+        "nmse_linear": 0.4279584064404436,
+        "nmse_db": -3.68598438302689,
+        "rmse": 0.580827422613271,
+        "cosine_similarity": 0.8359804319814903
+      },
+      "ar1": {
+        "nmse_linear": 0.3102290320382246,
+        "nmse_db": -5.083175622154666,
+        "rmse": 0.49452420172513734,
+        "cosine_similarity": 0.8359804319814903
+      },
+      "gru": {
+        "nmse_linear": 0.12219302407621672,
+        "nmse_db": -9.129535869877587,
+        "rmse": 0.31036271202600324,
+        "cosine_similarity": 0.9382882725972876
+      },
+      "gru_gain_over_persistence_db": 5.443551486850698,
+      "gru_gain_over_ar1_db": 4.046360247722921
+    },
+    {
+      "pilot_snr_db": 10.0,
+      "persistence": {
+        "nmse_linear": 0.1135472415562782,
+        "nmse_db": -9.44823411787164,
+        "rmse": 0.35291342518272206,
+        "cosine_similarity": 0.9464856185774463
+      },
+      "ar1": {
+        "nmse_linear": 0.10413728537796976,
+        "nmse_db": -9.823937475815312,
+        "rmse": 0.33797378214095447,
+        "cosine_similarity": 0.9464856185774463
+      },
+      "gru": {
+        "nmse_linear": 0.0555425793859709,
+        "nmse_db": -12.553739555709571,
+        "rmse": 0.2468271381424824,
+        "cosine_similarity": 0.9717208397542347
+      },
+      "gru_gain_over_persistence_db": 3.1055054378379303,
+      "gru_gain_over_ar1_db": 2.7298020798942595
+    },
+    {
+      "pilot_snr_db": 15.0,
+      "persistence": {
+        "nmse_linear": 0.05775009322668203,
+        "nmse_db": -12.384473103483566,
+        "rmse": 0.23555881687857844,
+        "cosine_similarity": 0.9716473787437733
+      },
+      "ar1": {
+        "nmse_linear": 0.05577726375203319,
+        "nmse_db": -12.535427945974085,
+        "rmse": 0.2315003341578182,
+        "cosine_similarity": 0.9716473787437735
+      },
+      "gru": {
+        "nmse_linear": 0.04306099449458743,
+        "nmse_db": -13.659159443563738,
+        "rmse": 0.20340660320610543,
+        "cosine_similarity": 0.9781973359242515
+      },
+      "gru_gain_over_persistence_db": 1.2746863400801711,
+      "gru_gain_over_ar1_db": 1.1237314975896524
+    },
+    {
+      "pilot_snr_db": 20.0,
+      "persistence": {
+        "nmse_linear": 0.0343363640472477,
+        "nmse_db": -14.642456951337408,
+        "rmse": 0.18430898238567753,
+        "cosine_similarity": 0.9833359999679067
+      },
+      "ar1": {
+        "nmse_linear": 0.03382680812757454,
+        "nmse_db": -14.707389799826448,
+        "rmse": 0.1829362864765529,
+        "cosine_similarity": 0.9833359999679067
+      },
+      "gru": {
+        "nmse_linear": 0.03155817008569534,
+        "nmse_db": -15.008881874881421,
+        "rmse": 0.176695404742896,
+        "cosine_similarity": 0.9844692559343633
+      },
+      "gru_gain_over_persistence_db": 0.3664249235440131,
+      "gru_gain_over_ar1_db": 0.30149207505497344
+    },
+    {
+      "pilot_snr_db": 25.0,
+      "persistence": {
+        "nmse_linear": 0.02955800820856527,
+        "nmse_db": -15.293248345929676,
+        "rmse": 0.1647794131345832,
+        "cosine_similarity": 0.9854341095215413
+      },
+      "ar1": {
+        "nmse_linear": 0.029292993508949115,
+        "nmse_db": -15.332362446383812,
+        "rmse": 0.1640390504763819,
+        "cosine_similarity": 0.9854341095215413
+      },
+      "gru": {
+        "nmse_linear": 0.0289978802596307,
+        "nmse_db": -15.37633747797326,
+        "rmse": 0.1632106502900047,
+        "cosine_similarity": 0.9855840499658193
+      },
+      "gru_gain_over_persistence_db": 0.08308913204358426,
+      "gru_gain_over_ar1_db": 0.04397503158944893
+    },
+    {
+      "pilot_snr_db": 30.0,
+      "persistence": {
+        "nmse_linear": 0.02999680827257834,
+        "nmse_db": -15.229249527253062,
+        "rmse": 0.15737101637000234,
+        "cosine_similarity": 0.9849387696823444
+      },
+      "ar1": {
+        "nmse_linear": 0.02977308023847656,
+        "nmse_db": -15.261762321530057,
+        "rmse": 0.1567830504249703,
+        "cosine_similarity": 0.9849387696823444
+      },
+      "gru": {
+        "nmse_linear": 0.029754142352494708,
+        "nmse_db": -15.264525635288141,
+        "rmse": 0.15673317967247377,
+        "cosine_similarity": 0.9849529929650381
+      },
+      "gru_gain_over_persistence_db": 0.03527610803507919,
+      "gru_gain_over_ar1_db": 0.0027633137580842515
+    }
+  ],
+  "checkpoint_path": "C:\\\u897f\u96c5\u5716\\checkpoints\\gru_csi_predictor_best.npz"
+}

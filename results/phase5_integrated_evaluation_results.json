@@ -1,0 +1,316 @@
+{
+  "results_by_doppler": [
+    {
+      "doppler_hz": 5.0,
+      "gru_predicted": {
+        "mean_ee_mbit_per_joule": 1.1234622706074715,
+        "mean_sum_rate_mbps": 2.708047481046444,
+        "mean_qos_outage_percent": 71.66666666666667,
+        "mean_sic_success_percent": 0.0,
+        "mean_tx_power_w": 0.5359274671560752,
+        "mean_nmse_db": -19.892836030623553
+      },
+      "delayed_csi": {
+        "mean_ee_mbit_per_joule": 1.1180667842082352,
+        "mean_sum_rate_mbps": 2.6913480123579734,
+        "mean_qos_outage_percent": 72.5,
+        "mean_sic_success_percent": 0.0,
+        "mean_tx_power_w": 0.534736074835919,
+        "mean_nmse_db": -15.745748428182887
+      },
+      "linear_ar1": {
+        "mean_ee_mbit_per_joule": 1.115978195086897,
+        "mean_sum_rate_mbps": 2.692017424256503,
+        "mean_qos_outage_percent": 72.5,
+        "mean_sic_success_percent": 0.0,
+        "mean_tx_power_w": 0.5366646554191121,
+        "mean_nmse_db": -15.852413587518326
+      },
+      "perfect_csi": {
+        "mean_ee_mbit_per_joule": 1.1295922246757963,
+        "mean_sum_rate_mbps": 2.722877097745667,
+        "mean_qos_outage_percent": 73.33333333333333,
+        "mean_sic_success_percent": 0.0,
+        "mean_tx_power_w": 0.5359492553557277,
+        "mean_nmse_db": -100.0
+      }
+    },
+    {
+      "doppler_hz": 15.0,
+      "gru_predicted": {
+        "mean_ee_mbit_per_joule": 2.835221947124632,
+        "mean_sum_rate_mbps": 6.5203225322467455,
+        "mean_qos_outage_percent": 31.666666666666668,
+        "mean_sic_success_percent": 66.0,
+        "mean_tx_power_w": 0.49445322219026366,
+        "mean_nmse_db": -17.16028809671948
+      },
+      "delayed_csi": {
+        "mean_ee_mbit_per_joule": 2.7895970116010056,
+        "mean_sum_rate_mbps": 6.404270222120604,
+        "mean_qos_outage_percent": 31.833333333333332,
+        "mean_sic_success_percent": 66.66666666666667,
+        "mean_tx_power_w": 0.4930067709721855,
+        "mean_nmse_db": -13.857341931621464
+      },
+      "linear_ar1": {
+        "mean_ee_mbit_per_joule": 2.778718042046898,
+        "mean_sum_rate_mbps": 6.400663310225244,
+        "mean_qos_outage_percent": 31.833333333333332,
+        "mean_sic_success_percent": 67.0,
+        "mean_tx_power_w": 0.49599719225822525,
+        "mean_nmse_db": -13.97910711800041
+      },
+      "perfect_csi": {
+        "mean_ee_mbit_per_joule": 2.7848421118917273,
+        "mean_sum_rate_mbps": 6.404613312759941,
+        "mean_qos_outage_percent": 31.833333333333332,
+        "mean_sic_success_percent": 65.33333333333333,
+        "mean_tx_power_w": 0.49443640786628634,
+        "mean_nmse_db": -100.0
+      }
+    },
+    {
+      "doppler_hz": 30.0,
+      "gru_predicted": {
+        "mean_ee_mbit_per_joule": 1.298886422231762,
+        "mean_sum_rate_mbps": 3.0950633827535854,
+        "mean_qos_outage_percent": 62.0,
+        "mean_sic_success_percent": 34.333333333333336,
+        "mean_tx_power_w": 0.5256695501247246,
+        "mean_nmse_db": -15.159643874992089
+      },
+      "delayed_csi": {
+        "mean_ee_mbit_per_joule": 1.2953616018303984,
+        "mean_sum_rate_mbps": 3.082563131929748,
+        "mean_qos_outage_percent": 63.0,
+        "mean_sic_success_percent": 35.666666666666664,
+        "mean_tx_power_w": 0.5245642036531306,
+        "mean_nmse_db": -13.480159474794444
+      },
+      "linear_ar1": {
+        "mean_ee_mbit_per_joule": 1.294464718800509,
+        "mean_sum_rate_mbps": 3.0832534973064667,
+        "mean_qos_outage_percent": 63.0,
+        "mean_sic_success_percent": 35.666666666666664,
+        "mean_tx_power_w": 0.5253781385959907,
+        "mean_nmse_db": -13.602900959947549
+      },
+      "perfect_csi": {
+        "mean_ee_mbit_per_joule": 1.3050503052218336,
+        "mean_sum_rate_mbps": 3.1078504559112563,
+        "mean_qos_outage_percent": 62.0,
+        "mean_sic_success_percent": 36.333333333333336,
+        "mean_tx_power_w": 0.5249504391157012,
+        "mean_nmse_db": -100.0
+      }
+    },
+    {
+      "doppler_hz": 50.0,
+      "gru_predicted": {
+        "mean_ee_mbit_per_joule": 1.45913914038505,
+        "mean_sum_rate_mbps": 3.631569277401216,
+        "mean_qos_outage_percent": 66.66666666666667,
+        "mean_sic_success_percent": 59.0,
+        "mean_tx_power_w": 0.5667528763108138,
+        "mean_nmse_db": -11.240859503528881
+      },
+      "delayed_csi": {
+        "mean_ee_mbit_per_joule": 1.4482220394189858,
+        "mean_sum_rate_mbps": 3.5960264752454516,
+        "mean_qos_outage_percent": 67.0,
+        "mean_sic_success_percent": 59.666666666666664,
+        "mean_tx_power_w": 0.5649441141282475,
+        "mean_nmse_db": -10.71461657551059
+      },
+      "linear_ar1": {
+        "mean_ee_mbit_per_joule": 1.4432956405893727,
+        "mean_sum_rate_mbps": 3.5949486796072705,
+        "mean_qos_outage_percent": 67.16666666666667,
+        "mean_sic_success_percent": 59.666666666666664,
+        "mean_tx_power_w": 0.5675831553435432,
+        "mean_nmse_db": -10.822449178263293
+      },
+      "perfect_csi": {
+        "mean_ee_mbit_per_joule": 1.5335741948437025,
+        "mean_sum_rate_mbps": 3.810749820480807,
+        "mean_qos_outage_percent": 62.833333333333336,
+        "mean_sic_success_percent": 61.0,
+        "mean_tx_power_w": 0.5649259097344368,
+        "mean_nmse_db": -100.0
+      }
+    },
+    {
+      "doppler_hz": 80.0,
+      "gru_predicted": {
+        "mean_ee_mbit_per_joule": 1.5583949173182958,
+        "mean_sum_rate_mbps": 3.873496851092165,
+        "mean_qos_outage_percent": 56.166666666666664,
+        "mean_sic_success_percent": 50.0,
+        "mean_tx_power_w": 0.5614473186070089,
+        "mean_nmse_db": -7.842988998113474
+      },
+      "delayed_csi": {
+        "mean_ee_mbit_per_joule": 1.6125468603558397,
+        "mean_sum_rate_mbps": 3.9987764289603196,
+        "mean_qos_outage_percent": 54.666666666666664,
+        "mean_sic_success_percent": 47.666666666666664,
+        "mean_tx_power_w": 0.5593113009562793,
+        "mean_nmse_db": -7.9127851892757155
+      },
+      "linear_ar1": {
+        "mean_ee_mbit_per_joule": 1.6101575179795413,
+        "mean_sum_rate_mbps": 4.001850864109113,
+        "mean_qos_outage_percent": 54.833333333333336,
+        "mean_sic_success_percent": 48.0,
+        "mean_tx_power_w": 0.5615787645724256,
+        "mean_nmse_db": -8.150825258911945
+      },
+      "perfect_csi": {
+        "mean_ee_mbit_per_joule": 1.6709751149456478,
+        "mean_sum_rate_mbps": 4.144983217380503,
+        "mean_qos_outage_percent": 53.5,
+        "mean_sic_success_percent": 53.0,
+        "mean_tx_power_w": 0.5591544139900562,
+        "mean_nmse_db": -100.0
+      }
+    },
+    {
+      "doppler_hz": 100.0,
+      "gru_predicted": {
+        "mean_ee_mbit_per_joule": 1.3793212855913084,
+        "mean_sum_rate_mbps": 3.455671182312023,
+        "mean_qos_outage_percent": 63.166666666666664,
+        "mean_sic_success_percent": 42.0,
+        "mean_tx_power_w": 0.5757584001928782,
+        "mean_nmse_db": -6.160222036394013
+      },
+      "delayed_csi": {
+        "mean_ee_mbit_per_joule": 1.377912395637379,
+        "mean_sum_rate_mbps": 3.4408898950353204,
+        "mean_qos_outage_percent": 64.0,
+        "mean_sic_success_percent": 42.666666666666664,
+        "mean_tx_power_w": 0.5721442854771526,
+        "mean_nmse_db": -6.371935815800878
+      },
+      "linear_ar1": {
+        "mean_ee_mbit_per_joule": 1.3730626196805051,
+        "mean_sum_rate_mbps": 3.4407040598091148,
+        "mean_qos_outage_percent": 63.666666666666664,
+        "mean_sic_success_percent": 42.666666666666664,
+        "mean_tx_power_w": 0.5752841856123238,
+        "mean_nmse_db": -6.696091819537341
+      },
+      "perfect_csi": {
+        "mean_ee_mbit_per_joule": 1.542564836853973,
+        "mean_sum_rate_mbps": 3.8552468827597326,
+        "mean_qos_outage_percent": 59.833333333333336,
+        "mean_sic_success_percent": 50.0,
+        "mean_tx_power_w": 0.5715196665872551,
+        "mean_nmse_db": -100.0
+      }
+    }
+  ],
+  "ee_curves": {
+    "gru_predicted": [
+      1.1234622706074715,
+      2.835221947124632,
+      1.298886422231762,
+      1.45913914038505,
+      1.5583949173182958,
+      1.3793212855913084
+    ],
+    "delayed_csi": [
+      1.1180667842082352,
+      2.7895970116010056,
+      1.2953616018303984,
+      1.4482220394189858,
+      1.6125468603558397,
+      1.377912395637379
+    ],
+    "linear_ar1": [
+      1.115978195086897,
+      2.778718042046898,
+      1.294464718800509,
+      1.4432956405893727,
+      1.6101575179795413,
+      1.3730626196805051
+    ],
+    "perfect_csi": [
+      1.1295922246757963,
+      2.7848421118917273,
+      1.3050503052218336,
+      1.5335741948437025,
+      1.6709751149456478,
+      1.542564836853973
+    ]
+  },
+  "qos_outage_curves": {
+    "gru_predicted": [
+      71.66666666666667,
+      31.666666666666668,
+      62.0,
+      66.66666666666667,
+      56.166666666666664,
+      63.166666666666664
+    ],
+    "delayed_csi": [
+      72.5,
+      31.833333333333332,
+      63.0,
+      67.0,
+      54.666666666666664,
+      64.0
+    ],
+    "linear_ar1": [
+      72.5,
+      31.833333333333332,
+      63.0,
+      67.16666666666667,
+      54.833333333333336,
+      63.666666666666664
+    ],
+    "perfect_csi": [
+      73.33333333333333,
+      31.833333333333332,
+      62.0,
+      62.833333333333336,
+      53.5,
+      59.833333333333336
+    ]
+  },
+  "sic_succ_curves": {
+    "gru_predicted": [
+      0.0,
+      66.0,
+      34.333333333333336,
+      59.0,
+      50.0,
+      42.0
+    ],
+    "delayed_csi": [
+      0.0,
+      66.66666666666667,
+      35.666666666666664,
+      59.666666666666664,
+      47.666666666666664,
+      42.666666666666664
+    ],
+    "linear_ar1": [
+      0.0,
+      67.0,
+      35.666666666666664,
+      59.666666666666664,
+      48.0,
+      42.666666666666664
+    ],
+    "perfect_csi": [
+      0.0,
+      65.33333333333333,
+      36.333333333333336,
+      61.0,
+      53.0,
+      50.0
+    ]
+  }
+}

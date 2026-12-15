@@ -1,0 +1,51 @@
+# ==============================================================================
+# .gitignore for Downlink MIMO-NOMA GRU-MAPPO Research Project
+# ==============================================================================
+
+# --- Python Cache & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# --- LaTeX Temporary Build Artifacts ---
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+
+# --- Project Temporary & Backup Folders ---
+results/temp_edge_profile/
+results/Before Updated/
+
+# --- Large Third-Party Reference PDFs (keeps reference paper/README.md) ---
+# If you also want to back up the downloaded reference PDFs on GitHub,
+# simply put a '#' in front of the line below.
+reference paper/*.pdf
+
+# --- OS & Editor Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
